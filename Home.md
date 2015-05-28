@@ -15,3 +15,7 @@ I build this package inspired by magento way of handling layouts, Yes this packa
   * [Caching](https://github.com/sunel/laravel-layout/wiki/Features#caching)
   * [Adding Top Menus](https://github.com/sunel/laravel-layout/wiki/Features#adding-top-menus)
   * [Adding Top Links](https://github.com/sunel/laravel-layout/wiki/Features#adding-top-links)
+
+-----------------------------------
+
+[default.xml](https://github.com/sunel/laravel-layout/wiki/defualt.xml)
