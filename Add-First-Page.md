@@ -10,6 +10,10 @@ This will move the default layout xml files into "resources/layout/layout" folde
 
 > Not a problem at all.You can change the options in the default xml with out touching the file, we will look into that later.
 
+This command will export basic css for a page layout
+```php
+ $ php artisan vendor:publish --provider="Layout\Provider\LayoutServiceProvider" --tag=public
+```
 Now in the layout config file add location of your xml files in the **'xml_location'**
 
 ```php
