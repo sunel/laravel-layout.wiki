@@ -78,7 +78,7 @@ add the below snippet
 
 Save the file.
 
-Note ```<home>``` this is the handle that loades the content for the page , to say it fills the placeholders which is defined in the **default** handle
+> Note ```<home>``` this is the handle that loades the content for the page , to say it fills the placeholders which is defined in the **default** handle
 
 Now when request for the router with the name **'home'**
 
