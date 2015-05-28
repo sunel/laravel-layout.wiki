@@ -4,3 +4,6 @@
 4. [Concepts](https://github.com/sunel/laravel-layout/wiki/Concepts)
 5. [How It Works](https://github.com/sunel/laravel-layout/wiki/How-It-Works)
 6. [Features](https://github.com/sunel/laravel-layout/wiki/Features)
+  * [Caching](https://github.com/sunel/laravel-layout/wiki/Features#caching)
+  * [Adding Top Menus](https://github.com/sunel/laravel-layout/wiki/Features#adding-top-menus)
+  * [Adding Top Links](https://github.com/sunel/laravel-layout/wiki/Features#adding-top-links)
