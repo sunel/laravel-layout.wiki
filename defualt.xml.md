@@ -1,3 +1,4 @@
+```xml
 <?xml version="1.0"?>
 <layout version="0.1.0">
 <!--
@@ -79,3 +80,4 @@ Default layout, loads most of the pages
 
     </default>
 </layout>
+```
