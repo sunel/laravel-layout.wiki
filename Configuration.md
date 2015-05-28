@@ -50,4 +50,4 @@ To add extra content in the head section. This can be anything.
  
 
 
-[← Installation](https://github.com/sunel/laravel-layout/wiki/Installation) | 
+[← Installation](https://github.com/sunel/laravel-layout/wiki/Installation) | 3. [Add First Page →](https://github.com/sunel/laravel-layout/wiki/AddFirstPage)
