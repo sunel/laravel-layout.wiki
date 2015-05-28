@@ -6,3 +6,4 @@ I build this package inspired by magento way of handling layouts, Yes this packa
 2. [Configuration](https://github.com/sunel/laravel-layout/wiki/Configuration)
 3. [Add First Page](https://github.com/sunel/laravel-layout/wiki/Add-First-Page)
 4. [Concepts](https://github.com/sunel/laravel-layout/wiki/Concepts)
+5. [How It Works](https://github.com/sunel/laravel-layout/wiki/How-It-Works)
