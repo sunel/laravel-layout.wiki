@@ -13,6 +13,7 @@ I build this package inspired by magento way of handling layouts, Yes this packa
   * [Layout Elements](https://github.com/sunel/laravel-layout/wiki/Concepts#layout-elements)
 5. [How It Works](https://github.com/sunel/laravel-layout/wiki/How-It-Works)
 6. [Inside Layout XML](https://github.com/sunel/laravel-layout/wiki/Inside-Layout-XML)
+ * [```<block>```](https://github.com/sunel/laravel-layout/wiki/Inside-Layout-XML#block)
 7. [Features](https://github.com/sunel/laravel-layout/wiki/Features)
   * [Caching](https://github.com/sunel/laravel-layout/wiki/Features#caching)
   * [Adding Top Menus](https://github.com/sunel/laravel-layout/wiki/Features#adding-top-menus)
