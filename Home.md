@@ -1,3 +1,5 @@
+> Documentation is not yet completed
+
 Simple way to build your page in an upgrade-compatible way
 
 I build this package inspired by magento way of handling layouts, Yes this package is a laravel port of magento layout module.If you are already familiar with Magento Layout then this will a breeze.
