@@ -7,7 +7,7 @@ You must then modify your `composer.json` file and run `composer update` to incl
 
 ```json
 "require": {
-    "sunel/laravel-layout": "0.1.0"
+    "sunel/laravel-layout": "0.1.*"
 }
 ```
 
