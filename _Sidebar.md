@@ -13,7 +13,7 @@
   * [```<block>```](https://github.com/sunel/laravel-layout/wiki/Inside-Layout-XML#block)
   * [```<reference>```](https://github.com/sunel/laravel-layout/wiki/Inside-Layout-XML#reference)
   * [```<action>```](https://github.com/sunel/laravel-layout/wiki/Inside-Layout-XML#action)
-  * [```<[page handles]>```](https://github.com/sunel/laravel-layout/wiki/Inside-Layout-XML#page-handles)
+  * [```<[page handles]>```](https://github.com/sunel/laravel-layout/wiki/Inside-Layout-XML#page-handler)
 7. [Features](https://github.com/sunel/laravel-layout/wiki/Features)
   * [Caching](https://github.com/sunel/laravel-layout/wiki/Features#caching)
   * [Adding Top Menus](https://github.com/sunel/laravel-layout/wiki/Features#adding-top-menus)
