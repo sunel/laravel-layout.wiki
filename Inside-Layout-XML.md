@@ -49,3 +49,13 @@ In the view file **child.1.blade.php** you can access the child block by
 ```$_this->getChildHtml()``` function, it is basically used to the get the content of the its child block. 
 
 Making child blocks, divides your view logic into separate files, and make reading of code simpler.
+
+### Default
+
+```xml
+  <default>
+    ...
+  </default>
+```
+
+The default tag means,  all blocks inside this tag are to be shown in all the pages. So blocks like header, footer, menu etc are placed inside tag, so that they are shown in all pages.
