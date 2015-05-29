@@ -57,7 +57,7 @@ It uses the popular package [lavary/laravel-menu](https://github.com/lavary/lara
 
 You can add links by referencing the block **top.links**
 
-```
+```xml
 <home>
     <reference name="top.links">
         <action method="addLink" translate="label title">
