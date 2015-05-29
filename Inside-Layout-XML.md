@@ -59,3 +59,8 @@ Making child blocks, divides your view logic into separate files, and make readi
 ```
 
 The default tag means,  all blocks inside this tag are to be shown in all the pages. So blocks like header, footer, menu etc are placed inside tag, so that they are shown in all pages.
+
+### Reference & Action
+
+To Explain this node we will look into a scenario 
+
