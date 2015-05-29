@@ -10,7 +10,7 @@ This will move the default layout xml files into **"resources/layout/layout"** f
 
 > Not a problem at all.You can change the options in the default xml with out touching the file, we will look into that later.
 
-This command will export basic css for a page layout
+This command will export basic css needed for a page layout
 ```php
  $ php artisan vendor:publish --provider="Layout\Provider\LayoutServiceProvider" --tag=public
 ```
@@ -51,7 +51,7 @@ Next create a xml file with any name
 
 > The hierarchy of loading files is based on alphabetical order in that respective folder. So the nodes of file that gets loaded last will have highest priority.
 
-add the below snippet
+and add the below snippet
 
 ```xml
 <?xml version="1.0"?>
