@@ -60,10 +60,6 @@ Making child blocks, divides your view logic into separate files, and make readi
 
 The default tag means,  all blocks inside this tag are to be shown in all the pages. So blocks like header, footer, menu etc are placed inside tag, so that they are shown in all pages.
 
-### Reference & Action
-
-To Explain these node we will look into a scenario.
-
 **The Root Block and Default Root Templates**
 
 There are 5 different type of page structures. These are 
@@ -89,8 +85,65 @@ In these files you will see HTML skeleton structure which has divided the page i
 ```
 The root block is like the top most parent block, this block defines the structure of a page and all other block comes as children of the root block.
 
+So, suppose if you want to set the structure of a page as 1column, then do the below inside the [page handler tag][6].
+
+```xml
+ <reference name="root">
+   <action method="setTemplate"><template>render::template.page.1column</template></action>
+ </reference>
+```
+
+Basically, this calls a function ```setTemplate``` in the root block. For example if you want the application login page to have ```2columns-left``` layout. Then you need to do this
+
+```xml
+<user_login>
+  <reference name="root">
+     <action method="setTemplate">
+           <template>render::template.page.2columns-left</template>      
+     </action>
+  </reference>
+</user_login>
+```
+
+There are few blocks which are important in the system layout and widely used. For example**, the content block, left, right, head (these are block name),** all these blocks are defined in [default.xml][7].
+
+ - Content block is used to display the main content area. 
+ - Left and Right are used in 2column-left layout and 2column-right layout respectively.
+ - Head is used to add css, javascript and other html tag related work.
+
+The important thing to know about these blocks is that, which ever child you add to these block, they automatically get displayed in them. You don’t need to call ```getChildHtml('childname')``` for these blocks.
+
+### Reference 
+
+As we know now layout is divided in many xml files. But there are many blocks that we want to use, lets say we have a user module and it has layout xml **user.xml** and we need to add a user profile details on left side, but it is defined in a different file like **default.xml**. For example the head, content, root block are all defined in **default.xml** but we want to use them in other layout files as well. To do this, we have a tag ```<reference>``` tag. Using this tag, we can take a reference of another block and add child elements to it or do other operations on it. For example, if I want to add a block in the left column as said from the **user.xml** file. we do this
+
+```xml
+<reference name='left'>
+    <block type='\Your\Block' name='somename' template='your.template' />
+</reference>
+```
+
+### Action
+
+Now you would have come across the ```<action>``` tag and must have a some idea, So basically the action tag calls the method that is been defined in the block class that it has been refereed too. The parameter are added as child nodes.
+
+```xml
+ <reference name="root">
+     <action method="setTemplate">
+           <template>render::template.page.2columns-left</template>      
+     </action>
+  </reference>
+```
+
+### Page Handler
+
+.....
+
+
 [1]:https://github.com/sunel/laravel-layout/blob/develop/views/template/page/1column.blade.php
 [2]:https://github.com/sunel/laravel-layout/blob/develop/views/template/page/2columns-left.blade.php
 [3]:https://github.com/sunel/laravel-layout/blob/develop/views/template/page/2columns-right.blade.php
 [4]:https://github.com/sunel/laravel-layout/blob/develop/views/template/page/3columns.blade.php
 [5]:https://github.com/sunel/laravel-layout/blob/develop/views/template/page/empty.blade.php
+[6]:https://github.com/sunel/laravel-layout/wiki/Inside-Layout-XML#page-handler
+[7]:https://github.com/sunel/laravel-layout/wiki/defualt.xml
