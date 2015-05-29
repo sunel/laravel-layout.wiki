@@ -87,4 +87,4 @@ Now when request for the router with the name **'home'**
 > **Note:**  in the ``` template="home" ``` you can give any template
 
 [← Configuration](https://github.com/sunel/laravel-layout/wiki/Configuration) | 
-[1]:https://github.com/sunel/laravel-layout/blob/develop/layout/default.xml
+[1]:https://github.com/sunel/laravel-layout/wiki/defualt.xml
