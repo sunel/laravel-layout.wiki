@@ -4,7 +4,7 @@ To move the files to your application run the following artisan command
 ```php
 $ php artisan vendor:publish --provider="Layout\Provider\LayoutServiceProvider" --tag=layout
 ```
-This will move the default layout xml files into "resources/layout/layout" folder.
+This will move the default layout xml files into **"resources/layout/layout"** folder.
 
 > What if we need to change it???
 
