@@ -8,7 +8,6 @@ A basic layout block looks like
 Here
  
 1. class = Php file where all functions used in ```render::template.page.html.topmenu``` are location. This the block class. For eg. In the current case it is ```\Layout\Page\Html\TopMenu```
-
 All the block class must be a instance of ```\Layout\Block```
 
 2. name = any unique name given for the block 
