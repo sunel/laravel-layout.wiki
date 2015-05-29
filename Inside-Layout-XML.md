@@ -1,4 +1,4 @@
-#### Block
+### Block
 
 A basic layout block looks like
 ```xml
@@ -8,7 +8,7 @@ A basic layout block looks like
 Here
  
 1. class = Php file where all functions used in ```render::template.page.html.topmenu``` are location. This the block class. For eg. In the current case it is ```\Layout\Page\Html\TopMenu```.
-All the block class must be a instance of ```\Layout\Block```
+All the block class must be a instance of **```\Layout\Block```**
 
 2. name = any unique name given for the block 
 3. template = path of the view file used
@@ -20,3 +20,32 @@ In the template file, we using various php function ```$_this``` object.  The ``
 
 So the function ```$_this->getMenus()``` is a class function, which is defined in class ```\Layout\Page\Html\TopMenu```. So if block type is wrong, then a block doesn’t work.
 
+#### Child Block
+
+Put one block tag inside another to make a child block.
+
+```xml
+ <block class="\Layout\Block" name="parent" as="parent" template="parent">
+      <block class="\Layout\Block" name="child.1" as="child.1" template="child.1">
+         <block class="\Layout\Block" name="child.1.1" as="child.1.1" template="child.1.1">
+      </block>
+      <block class="\Layout\Block" name="child.2" as="child.2" template="child.2">
+ </block>
+```
+
+In the view file **parent.blade.php** you can access the child block by
+
+```php
+   {!! $_this->getChildHtml('child.1') !!}
+   {!! $_this->getChildHtml('child.2') !!}
+```
+
+In the view file **child.1.blade.php** you can access the child block by
+
+```php
+   {!! $_this->getChildHtml('child.1.1') !!}
+```
+
+```$_this->getChildHtml()``` function, it is basically used to the get the content of the its child block. 
+
+Making child blocks, divides your view logic into separate files, and make reading of code simpler.
