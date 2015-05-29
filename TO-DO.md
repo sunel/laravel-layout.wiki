@@ -1,4 +1,3 @@
-## To Do
 
 - [ ] Clear Documentation
 - [ ] Stable Release
