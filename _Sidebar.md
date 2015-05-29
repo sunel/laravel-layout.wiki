@@ -10,6 +10,7 @@
 5. [How It Works](https://github.com/sunel/laravel-layout/wiki/How-It-Works)
 6. [Inside Layout XML](https://github.com/sunel/laravel-layout/wiki/Inside-Layout-XML)
  * [```<block>```](https://github.com/sunel/laravel-layout/wiki/Inside-Layout-XML#block)
+ * [```<default>```](https://github.com/sunel/laravel-layout/wiki/Inside-Layout-XML#default)
 7. [Features](https://github.com/sunel/laravel-layout/wiki/Features)
   * [Caching](https://github.com/sunel/laravel-layout/wiki/Features#caching)
   * [Adding Top Menus](https://github.com/sunel/laravel-layout/wiki/Features#adding-top-menus)
