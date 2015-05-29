@@ -1,0 +1,1 @@
+This system provide a flexible way of hooking into the layout at any point using events.
