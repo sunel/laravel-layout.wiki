@@ -17,7 +17,6 @@ This command will export basic css needed for a page layout
 Now in the layout config file add location of your xml files in the **'xml_location'**
 
 ```php
-
 'xml_location' => [
     __DIR__.'/../resources/layout/layout'
 ],
