@@ -21,7 +21,7 @@ Enabling sample menu will add few top menu.This is just a hint to show how a men
 
 #### Session Name
 
-This variable is used to get the session details for caching purpose. Mostly this is will the same name given in the 'sesssion.cookie' config.
+This variable is used to get the session details for caching purpose. Mostly this is will the same name given in the **'session.cookie'** config.
 
 #### XML Location
 
