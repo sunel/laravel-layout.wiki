@@ -37,6 +37,7 @@ I build this package inspired by magento way of handling layouts, Yes this packa
   * [Enable Cache](https://github.com/sunel/laravel-layout/wiki/How-To#enable-cache)
   * [Disable Cache](https://github.com/sunel/laravel-layout/wiki/How-To#disable-cache)
   * [Update Head Section](https://github.com/sunel/laravel-layout/wiki/How-To#update-head-section)
+  * [Add Breadcrumbs](https://github.com/sunel/laravel-layout/wiki/How-To#add-creadcrumbs)
   * [Create Custom Skeleton](https://github.com/sunel/laravel-layout/wiki/How-To#create-custom-skeleton)
 
 [TODO](https://github.com/sunel/laravel-layout/wiki/TO-DO)
