@@ -35,8 +35,7 @@ List of absolute location path of the layout xml files.
 
 **Layout**
 
-   Enabling layout cache will cache the genrated xml files based on each handles (routers) and also avoid fetching    
-   from file every time.
+   Enabling layout cache will cache the genrated xml files based on each handles (routers) and also avoid fetching from file every time.
 
 #### Head Options
 
