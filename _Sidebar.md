@@ -16,7 +16,7 @@
   * [Adding Top Links](https://github.com/sunel/laravel-layout/wiki/Features#adding-top-links)
   * [Multiple Handles](https://github.com/sunel/laravel-layout/wiki/Features#multiplehandles)
 
-[TODO](https://github.com/sunel/laravel-layout/wiki/TODO)
+[TODO](https://github.com/sunel/laravel-layout/wiki/TO-DO)
 
 -----------------------------------
 
