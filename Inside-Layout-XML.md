@@ -67,11 +67,11 @@ To Explain these node we will look into a scenario.
 **The Root Block and Default Root Templates**
 
 There are 5 different type of page structures. These are 
- - 1 column layout - 'template/page/1column.blade.php'
- - 2 column left   - 'template/page/2columns-left.blade.php'
- - 2 column right  - 'template/page/2columns-right.blade.php'
- - 3 column layout - 'template/page/3columns.blade.php'
- - empty layout    - 'template/page/empty.blade.php'
+ - 1 column layout - [template/page/1column.blade.php][1]
+ - 2 column left   - [template/page/2columns-left.blade.php][2]
+ - 2 column right  - [template/page/2columns-right.blade.php][3]
+ - 3 column layout - [template/page/3columns.blade.php][4]
+ - empty layout    - [template/page/empty.blade.php][5]
 
 In these files you will see HTML skeleton structure which has divided the page into header, footer, left column, right column, main body etc, these files make the basic skeleton of the pages. You will find many 
 
@@ -88,3 +88,9 @@ In these files you will see HTML skeleton structure which has divided the page i
 </block>
 ```
 The root block is like the top most parent block, this block defines the structure of a page and all other block comes as children of the root block.
+
+[1]:https://github.com/sunel/laravel-layout/blob/develop/views/template/page/1column.blade.php
+[2]:https://github.com/sunel/laravel-layout/blob/develop/views/template/page/2columns-left.blade.php
+[3]:https://github.com/sunel/laravel-layout/blob/develop/views/template/page/2columns-right.blade.php
+[4]:https://github.com/sunel/laravel-layout/blob/develop/views/template/page/3columns.blade.php
+[5]:https://github.com/sunel/laravel-layout/blob/develop/views/template/page/empty.blade.php
