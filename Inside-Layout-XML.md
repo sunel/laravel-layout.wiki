@@ -137,8 +137,55 @@ Now you would have come across the ```<action>``` tag and must have a some idea,
 
 ### Page Handler
 
-.....
+They are used to display block specific to pages. Like if we want to place a block on the user account page or registration page then we use such tags. These tags are based on the router name of the URL.
 
+For eg,
+```php
+Route::get('/user/account',['as'=>'user.account',function(){	
+	return render();	
+}]);
+```
+So the layout tag for user account page would be ```<user_account>```
+
+```xml
+<user_account>
+  <reference name="root">
+     <action method="setTemplate">
+           <template>render::template.page.2columns-left</template>      
+     </action>
+  </reference>
+  <reference name='content'>
+      <block type='\Your\Block' name='somename' template='your.template' />
+  </reference>
+  <reference name='left'>
+      <block type='\Your\Block' name='somename' template='your.template' />
+  </reference> 
+</user_account>
+```
+
+```php
+Route::get('/user/account/edit',['as'=>'user.account.edit',function(){	
+	return render();	
+}]);
+```
+So the layout tag for user account edit page would be ```<user_account_edit>```
+
+```xml
+<user_account_edit>
+  <reference name="root">
+     <action method="setTemplate">
+           <template>render::template.page.2columns-left</template>      
+     </action>
+  </reference>
+  <reference name='content'>
+      <block type='\Your\Block' name='somename' template='your.template' />
+  </reference>
+  <reference name='left'>
+      <block type='\Your\Block' name='somename' template='your.template' />
+  </reference> 
+</user_account_edit>
+```
+The blocks inside such tags are read on those pages and not other pages.
 
 [1]:https://github.com/sunel/laravel-layout/blob/develop/views/template/page/1column.blade.php
 [2]:https://github.com/sunel/laravel-layout/blob/develop/views/template/page/2columns-left.blade.php
