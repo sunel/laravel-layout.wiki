@@ -26,6 +26,8 @@
     - [Master Css](https://github.com/sunel/laravel-layout/wiki/How-To#master-css)
   * [Remove Css](https://github.com/sunel/laravel-layout/wiki/How-To#remove-css)
   * [Add Javascript](https://github.com/sunel/laravel-layout/wiki/How-To#add-javascript)
+    - [External Js](https://github.com/sunel/laravel-layout/wiki/How-To#add-external-js)
+    - [Master Js](https://github.com/sunel/laravel-layout/wiki/How-To#master-js)
   * [Remove Javascript](https://github.com/sunel/laravel-layout/wiki/How-To#remove-javascript)
   * [Add Child Block](https://github.com/sunel/laravel-layout/wiki/How-To#add-child-block)
   * [Call Child Block](https://github.com/sunel/laravel-layout/wiki/How-To#call-child-block)
