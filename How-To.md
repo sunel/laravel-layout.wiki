@@ -115,7 +115,7 @@ This is will add the Javascript to specific page with the given handler
 </action>
 ```
 
-#### Add External Css
+#### Add External Js
 
 ```xml
 <action method="addExternalItem">
