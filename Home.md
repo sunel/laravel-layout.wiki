@@ -26,6 +26,8 @@ I build this package inspired by magento way of handling layouts, Yes this packa
 8. [Events](https://github.com/sunel/laravel-layout/wiki/Events)
 9. [How To](https://github.com/sunel/laravel-layout/wiki/How-To)
   * [Add Css](https://github.com/sunel/laravel-layout/wiki/How-To#add-css)
+    - [External Css](https://github.com/sunel/laravel-layout/wiki/How-To#add-external-css)
+    - [Master Css](https://github.com/sunel/laravel-layout/wiki/How-To#master-css)
   * [Remove Css](https://github.com/sunel/laravel-layout/wiki/How-To#remove-css)
   * [Add Javascript](https://github.com/sunel/laravel-layout/wiki/How-To#add-javascript)
   * [Remove Javascript](https://github.com/sunel/laravel-layout/wiki/How-To#remove-javascript)
