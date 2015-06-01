@@ -174,10 +174,30 @@ This will call all the child blocks.
 ```
 
 ### Unset Child Block
-...
+
+The ```unsetChild``` function will operate using the alias (the ```as``` attribute rather than the ```name``` attribute.
+
+```xml
+<reference name="right">                
+    <action method="unsetChild"><name>child</name></action>
+    //.....
+</reference>
+```
+
+you may only want to remove a block from a reference in a specific layout handle, in which case you should use ```unsetChild```. It is often used to remove a block from a reference, but then re-insert the same block with a different position. This would not have been possible with remove.
 
 ### Remove Child Block
-...
+
+Remove nodes will be processed after all layout handles are merged, and are a good way to remove a block regardless of which layout handle loaded the block, you just want to get rid of it entirely for some handles! It also removes recursively, so all you need to specify is the layout handle.
+
+```xml
+<reference name="right">                
+    <remove name="child" />
+    //.....
+</reference>
+```
+
+Also, any child blocks declared for a ```<remove />``` block will also not be instantiated.
 
 ### Add Menu
 ...
