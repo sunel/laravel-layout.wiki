@@ -167,6 +167,12 @@ In the view file **parent.blade.php** you can access the child block by
    {!! $_this->getChildHtml('child.2') !!}
 ```
 
+This will call all the child blocks.
+
+```php
+   {!! $_this->getChildHtml() !!}
+```
+
 ### Unset Child Block
 ...
 
