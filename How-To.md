@@ -52,16 +52,16 @@ This is will add the css to specific page with the given handler
 
 #### Master Css 
 
-Master Css is nothing but, you will have all the css combined and minified in to single file to reduce the number of resource request. So to support this we need to remove all the css previously added form any layout files and add this one  master file.
+we will combined and minify all the css  in to single file to reduce the number of resource request. So to support this we need to remove all the css previously added form any layout files and add one  master file.
 
-Not a big problem, we have a simple method to achieve this
+Not a big deal, we have a simple method to achieve this
 
 ```xml
 <action method="addMasterCss">
   <stylesheet>path/to/master.css</stylesheet>
 </action>
 ```
-This is remove all the css that are added using ```addCss``` and add the master css.
+This will remove all the css that has been added using ```addCss``` and then add the master css.
 
 ### Remove Css
 ```xml
@@ -127,14 +127,14 @@ This is will add the Javascript to specific page with the given handler
 
 #### Master JS
 
-It is same as Master Js
+It is same as Master Css
 
 ```xml
 <action method="addMasterJs">
    <script>path/to/master.js</script>
 </action>
 ```
-This is remove all the js that are added using ```addJs``` and add the master js.
+This will remove all the js that has been added using ```addJs``` and then add the master js.
 
 
 ### Remove Javascript
@@ -148,10 +148,24 @@ This is remove all the js that are added using ```addJs``` and add the master js
 ```
 
 ### Add Child Block
-...
+
+```xml
+ <block class="\Layout\Block" name="parent" as="parent" template="parent">
+      <block class="\Layout\Block" name="child.1" as="child.1" template="child.1">
+         <block class="\Layout\Block" name="child.1.1" as="child.1.1" template="child.1.1">
+      </block>
+      <block class="\Layout\Block" name="child.2" as="child.2" template="child.2">
+ </block>
+```
 
 ### Call Child Block
-...
+
+In the view file **parent.blade.php** you can access the child block by
+
+```php
+   {!! $_this->getChildHtml('child.1') !!}
+   {!! $_this->getChildHtml('child.2') !!}
+```
 
 ### Unset Child Block
 ...
