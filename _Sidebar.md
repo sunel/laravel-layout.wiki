@@ -44,4 +44,4 @@
 
 -----------------------------------
 
-[default.xml](https://github.com/sunel/laravel-layout/wiki/defualt.xml)
+[default.xml](https://github.com/sunel/laravel-layout/wiki/default.xml)
