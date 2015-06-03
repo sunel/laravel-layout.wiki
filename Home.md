@@ -48,4 +48,4 @@ I build this package inspired by magento way of handling layouts, Yes this packa
 
 -----------------------------------
 
-[default.xml](https://github.com/sunel/laravel-layout/wiki/defualt.xml)
+[default.xml](https://github.com/sunel/laravel-layout/wiki/default.xml)
