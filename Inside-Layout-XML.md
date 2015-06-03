@@ -193,4 +193,4 @@ The blocks inside such tags are read on those pages and not other pages.
 [4]:https://github.com/sunel/laravel-layout/blob/develop/views/template/page/3columns.blade.php
 [5]:https://github.com/sunel/laravel-layout/blob/develop/views/template/page/empty.blade.php
 [6]:https://github.com/sunel/laravel-layout/wiki/Inside-Layout-XML#page-handler
-[7]:https://github.com/sunel/laravel-layout/wiki/defualt.xml
+[7]:https://github.com/sunel/laravel-layout/wiki/default.xml
