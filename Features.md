@@ -17,7 +17,7 @@ This package supports caching out of the box.
      */
     const CACHE_TAGS_DATA_KEY = 'cache_tags';
 
-    public function _construct()
+    public function boot()
     {
         $this->addData([
             'cache_lifetime' => Carbon::now()->addMinutes(10),
