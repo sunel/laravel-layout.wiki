@@ -23,7 +23,7 @@ Once the package is installed you need to open `app/config/app.php` and register
 
 ```php
 'providers' => [
-    'Layout\Provider\LayoutServiceProvider'
+    Layout\Provider\LayoutServiceProvider::class
 ]
 ```
 
