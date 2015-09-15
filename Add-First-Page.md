@@ -18,7 +18,7 @@ Now in the layout config file add location of your xml files in the **'xml_locat
 
 ```php
 'xml_location' => [
-    __DIR__.'/../resources/layout/layout'
+    __DIR__.'/../resources/layout'
 ],
 
 ```
